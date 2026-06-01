@@ -1,0 +1,43 @@
+.donations-container {
+    text-align: center;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  .donations-container p {
+    text-align: left;
+  }
+
+  
+
+
+  .donations-container table {
+    width: 80%;
+    border-collapse: collapse;
+  }
+  .donations-container td {
+    padding: 6px;
+    vertical-align: top;
+  }
+  .donations-container td.label {
+    text-align: right;
+
+    font-weight: bold;
+    width: 30%;
+    color: #333;
+  }
+  .donations-container td.value {
+    text-align: left;
+
+    width: 30%;
+    color: #555;
+  }
+
+  .donations-container img {
+    /* text-align: center; */
+    width: 50%;
+    height: 50%;
+    display: block;
+  }
+  
+  

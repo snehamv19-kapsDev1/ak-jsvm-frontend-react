@@ -1,0 +1,33 @@
+.grid-collage {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 10px;
+    width: 90%;
+    margin: auto;
+  }
+  
+  .grid-item {
+    overflow: hidden;
+    border-radius: 8px;
+  }
+  
+  .grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Keeps image proportions nice */
+    transition: transform 0.3s ease;
+  }
+  
+  .grid-item img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Optional: Make height vary for collage effect */
+  .grid-item:nth-child(odd) img {
+    height: 250px;
+  }
+  
+  .grid-item:nth-child(even) img {
+    height: 350px;
+  }
+  

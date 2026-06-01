@@ -1,0 +1,14 @@
+/* masonry.css */
+.masonry {
+  column-count: 3; 
+  column-gap: 15px;
+  max-width: 900px; 
+  padding: 20px;
+}
+
+.masonry img {
+  width: 100%;
+  display: flex;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}

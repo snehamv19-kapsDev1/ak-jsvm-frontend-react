@@ -1,0 +1,192 @@
+/* src/styles/Events.css */
+
+/* --- Font Import (place at the very top) --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* --- Basic Reset & Body Styling --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7fa; /* Light background for the page */
+    color: #333; /* Default text color */
+    line-height: 1.6;
+}
+
+/* .container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+} */
+
+/* --- Page Header Styling --- */
+.page-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.page-header h1 {
+    font-size: 3em;
+    color: #2c3e50; /* Darker heading color */
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block; /* Allows the ::after pseudo-element to be centered */
+}
+
+.page-header h1::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #007bff; /* Primary accent color for the underline */
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.page-header p {
+    font-size: 1.1em;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* --- Event Grid Layout --- */
+.event-grid {
+    display: grid;
+    /* Responsive grid: columns adjust based on available space */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* Space between cards */
+}
+
+/* --- Event Card Styling --- */
+.event-card {
+    background-color: #fff; /* White background for cards */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); /* Soft shadow */
+    overflow: hidden; /* Ensures image corners are rounded */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effects */
+    display: flex; /* Use flexbox for vertical layout within the card */
+    flex-direction: column;
+}
+
+.event-card:hover {
+    transform: translateY(-8px); /* Lift effect on hover */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12); /* Enhanced shadow on hover */
+}
+
+.event-card-image {
+    width: 100%;
+    height: 200px; /* Fixed height for consistent image size */
+    overflow: hidden;
+    position: relative; /* For positioning the date badge */
+}
+
+.event-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures images cover the area without distortion */
+    transition: transform 0.3s ease; /* Smooth zoom effect on image */
+}
+
+.event-card:hover .event-card-image img {
+    transform: scale(1.05); /* Slight zoom on image hover */
+}
+
+.event-card-date-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #007bff; /* Primary accent color */
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.event-card-date-badge .month {
+    display: block; /* Makes the month go to the next line */
+    font-size: 0.7em;
+    text-transform: uppercase;
+}
+
+.event-card-content {
+    padding: 20px;
+    flex-grow: 1; /* Allows content to expand and fill space */
+    display: flex;
+    flex-direction: column;
+}
+
+.event-card-title {
+    font-size: 1.8em;
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+.event-card-meta {
+    font-size: 0.95em;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.event-card-meta span {
+    margin-right: 15px;
+    display: inline-block; /* Keeps spans on the same line but allows spacing */
+}
+
+.event-card-meta .icon {
+    margin-right: 5px;
+    color: #007bff; /* Accent color for icons */
+}
+
+.event-card-description {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 20px;
+    flex-grow: 1; /* Pushes the button to the bottom if description varies in length */
+}
+
+.event-card-actions {
+    margin-top: auto; /* Pushes the actions to the bottom of the card */
+    text-align: right;
+}
+
+.event-card-button {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none; /* Remove underline from links */
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.event-card-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+    .event-grid {
+        grid-template-columns: 1fr; /* Stack cards vertically on smaller screens */
+    }
+
+    .page-header h1 {
+        font-size: 2.5em;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header h1 {
+        font-size: 2em;
+    }
+
+    .event-card-title {
+        font-size: 1.5em;
+    }
+}

@@ -1,0 +1,48 @@
+/* Global Reset */
+
+body {
+  margin: 0;
+}
+
+.page-content {
+  margin-top: 20rem;  /* 180px; adjust based on header height */
+}
+
+.app-wrapper {
+  display: flex; /* Makes App a flex container */
+  flex-direction: column; /* Stacks children vertically */
+  min-height: 100vh; /* Ensures App is at least the full height of the viewport */
+  /* If you want the background from the footer to extend up, you can put it here,
+     but typically the main content will have its own background.
+     Based on your image, only the footer area is light blue-green. */
+    background-image: url('./assets/bg-img.webp');
+    background-size: cover; /* Optional: Adjusts background image size */
+    background-position: center; /* Optional: Centers the background image */
+    background-repeat: no-repeat; /* Optional: Prevents image tiling */
+    font-family: Arial, sans-serif;
+
+}
+
+/* Optional: Make links look consistent across app */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Layout helper (if needed) */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Ensure App doesn't create unwanted margin */
+#root, .App {
+  width: 100%;
+  height: 100%;
+}
+
+/* Optional spacing between sections below header */
+main {
+  padding: 20px;
+}

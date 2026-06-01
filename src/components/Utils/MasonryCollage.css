@@ -1,0 +1,70 @@
+.masonry-container {
+    /* display: grid; */
+    /* column-count: 3; 
+    column-gap: 15px;
+    padding: 10px; */
+  /* }
+  .container { */
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Define columns */
+    grid-template-rows: masonry; /* Apply masonry layout to rows */
+    gap: 1rem;
+}
+  .masonry-item {
+    /* margin-bottom: 15px;
+    break-inside: avoid;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .item { */
+    display: inline-block; /* Essential for CSS columns to work correctly */
+    width: 100%; /* Ensures items take full column width */
+    break-inside: avoid; /* Prevents items from splitting across columns */
+    margin-bottom: 1rem; /* Adds vertical spacing between items */
+}
+  
+  .masonry-item img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+  }
+  
+  .masonry-item img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Fade-in animation */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeSlideUp 0.6s ease forwards;
+  }
+  
+  @keyframes fadeSlideUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .masonry-container {
+      column-count: 3;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .masonry-container {
+      column-count: 2;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .masonry-container {
+      column-count: 1;
+    }
+  }
+  

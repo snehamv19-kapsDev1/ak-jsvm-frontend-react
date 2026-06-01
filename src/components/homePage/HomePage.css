@@ -1,0 +1,13 @@
+
+.homepage-container {
+  text-align: center;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.homepage-container p {
+  display: flex;
+  text-align: left;
+}
+
+

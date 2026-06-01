@@ -1,0 +1,81 @@
+.footer {
+    background-color: #3de0dd;
+    color: #333; /* Default text color for the footer content */
+    padding: 30px 20px; /* Adjust padding as needed */
+    text-align: center;
+    margin-top: auto; /* This is the key property to push the footer to the bottom */
+    width: 100%; /* Ensure footer spans full width */
+    box-sizing: border-box; /* Include padding in the element's total width and height */
+    flex-shrink: 0; /* Prevents the footer from shrinking */
+  }
+  
+  .footer-content {
+    max-width: 960px; /* Max width for the content inside the footer */
+    margin: 0 auto; /* Center the content within the footer */
+    display: flex;
+    flex-direction: column; /* Stack items vertically by default on small screens */
+    align-items: center; /* Center items horizontally */
+    gap: 20px; /* Space between the name and the logo/address block */
+  }
+  
+  .footer-mandal-name {
+    color: #d90000;
+    font-size: 2rem;    /* Larger font size for prominence */
+    font-weight: bold;
+    margin: 0; /* Reset default margins */
+  }
+  
+  .footer-contact-info {
+    display: flex;
+    flex-direction: column; /* Stack logo and address vertically on small screens */
+    align-items: center; /* Center items horizontally */
+    gap: 20px; /* Space between logo and address block */
+  }
+  
+  .footer-logo {
+    width: 100px; /* Adjust logo size as needed */
+    height: auto;
+    flex-shrink: 0; /* Prevent logo from shrinking */
+  }
+  
+  .footer-address p {
+    margin: 5px 0; /* Spacing for address lines */
+    line-height: 1.4;
+    font-size: 1.1em; /* Slightly larger font for readability */
+  }
+  
+  /* Responsive adjustments for larger screens */
+  @media (min-width: 768px) {
+    .footer-content {
+      /* No change to flex-direction here, as we want the name above the contact info */
+    }
+  
+    .footer-contact-info {
+      flex-direction: row; /* Arrange logo and address horizontally on larger screens */
+      justify-content: center; /* Center them when side-by-side */
+      align-items: center; /* Vertically align items */
+      text-align: left; /* Align address text to the left when side-by-side */
+    }
+  
+    .footer-logo {
+      margin-right: 30px; /* Space between logo and text when side-by-side */
+    }
+  
+    .footer-mandal-name {
+      font-size: 1.8em; /* Larger font on tablets/desktops */
+    }
+  
+    .footer-address p {
+      font-size: 1.2em; /* Larger font for address on larger screens */
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .footer-mandal-name {
+      font-size: 2em;
+    }
+  
+    .footer-logo {
+      width: 120px; /* Even larger logo on very large screens */
+    }
+  }

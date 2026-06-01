@@ -1,0 +1,233 @@
+
+/* ================= HEADER WRAPPER ================= */
+.header-wrapper {
+    width: 100%;
+    font-family: 'Arial', sans-serif;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ================= TOP BAR ================= */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.3rem 2rem;
+    background-color: #f5f5f5;
+    font-size: 0.85rem;
+}
+
+.topbar-left,
+.topbar-right {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.top-item.emergency {
+    font-weight: bold;
+    color: red;
+}
+
+/* ================= MAIN HEADER ================= */
+.main-header {
+    /* padding: 0.5rem 0.5rem 0.5rem 0.5rem; */
+    border-bottom: 1px solid #ddd;
+    background-color: #0ed6d6;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.logo img {
+    height: 150px;
+    display: block;
+}
+
+.title-section {
+    flex: 1;
+    text-align: center;
+    min-width: 200px;
+}
+
+.title-section h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.sanskrit-text {
+    margin: 0.5rem 0 0;
+    font-size: 1rem;
+    font-style: italic;
+}
+
+/* ================= AUTH SECTION ================= */
+/*.auth-section {*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*    gap: 0.5rem;*/
+/*    text-align: right;*/
+/*}*/
+
+/*.auth-section .btn {*/
+/*    padding: 0.4rem 1rem;*/
+/*    border-radius: 5px;*/
+/*    cursor: pointer;*/
+/*    text-decoration: none;*/
+/*}*/
+
+/*.auth-section .btn.primary {*/
+/*    background-color: #007bff;*/
+/*    color: #fff;*/
+/*    border: none;*/
+/*}*/
+
+/*.auth-section .btn.outline {*/
+/*    border: 1px solid #007bff;*/
+/*    color: #007bff;*/
+/*    background-color: transparent;*/
+/*}*/
+/* ================= AUTH SECTION ================= */
+.auth-section {
+    padding: 0.5rem 0.5rem 0.5rem 0.5rem;
+    display: flex;
+    /* flex-direction: column; stacked by default on desktop */
+    gap: 0.5rem;
+    text-align: right;
+}
+
+/* Buttons base style */
+.auth-section .btn {
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Primary (Login / Logout) button */
+.auth-section .btn.primary {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+}
+
+.auth-section .btn.primary:hover {
+    background-color: #0056b3;
+    color: #fff;
+}
+
+/* Outline (Register) button */
+.auth-section .btn.outline {
+    border: 2px solid #007bff;
+    color: #007bff;
+    background-color: transparent;
+}
+
+.auth-section .btn.outline:hover {
+    background-color: #007bff;
+    color: #fff;
+    border: 2px solid #007bff;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background-color: orange;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links li a:hover {
+    color: #007bff;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    .header-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    /*.auth-section {*/
+    /*    text-align: center;*/
+    /*    flex-direction: row;*/
+    /*    gap: 1rem;*/
+    /*}
+    */
+    /* Responsive: align buttons in row on smaller screens */
+    @media (max-width: 1024px) {
+        .auth-section {
+            flex-direction: row;
+            justify-content: center;
+            gap: 1rem;
+            text-align: center;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .auth-section .btn {
+            padding: 0.4rem 1rem;
+            font-size: 0.9rem;
+        }
+    }
+
+
+    .logo img {
+        margin: 0.5rem, 0.5rem, 0.5rem, 0.5rem;
+        /* height: 120px; */
+    }
+}
+
+
+@media (max-width: 768px) {
+    .title-section h1 {
+        font-size: 1.4rem;
+    }
+
+    .sanskrit-text {
+        font-size: 0.9rem;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo img {
+        height: 80px;
+    }
+
+    .title-section h1 {
+        font-size: 1.2rem;
+    }
+
+    .sanskrit-text {
+        font-size: 0.8rem;
+    }
+}
